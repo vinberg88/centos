@@ -1,0 +1,344 @@
+Centos 10 and NIRI - Install NIRI via Centos 10 - WSL2 - X410 - Windows 11 - Linux - YouTUBE - 2026
+
+
+How to install NIRI via CentOS Stream 10 - TEXT Via GitHUB.
+Comming Zone…. 
+
+How to install NIRI via CentOS Stream 10 - MOVIE Via YouTUBE.
+Comming Zone….    
+
+
+Download Centos 10 STREAM here: https://github.com/vinberg88/centos/releases
+
+After download CENTOS 10 STREAM - Press the blue Icon and you will setup user and CENTOS 10 STREAM for WSL2.
+
+
+TOOLS THAT I USE FOR WSL and WINDOWS 11 - NIRI - Centos 10 - 2026
+
+Raft WSL - Handel WSL image easy and Linux for WSL and Windows 11.
+https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+
+                 ..                     Centos 10 Stream and NIRI
+               .PLTJ.                   
+              <><><><>                  OS: Windows 11 Pro for Workstations (26H2) x86_64
+     KKSSV' 4KKK LJ KKKL.'VSSKK 
+     KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
+     V' ' 'VKKKK LJ KKKKV' ' 'V         
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.5.0)
+   . KKKKKA.' 'V LJ V' '.4KKKKK .       
+ .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+<QDD ++++++++++++  ++++++++++++ GFD>    
+ 'VD KKKKKKKK'.. LJ ..'KKKKKKKK FV      MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+   ' VKKKKK'. .4 LJ K. .'KKKKKV '       
+      'VK'. .4KK LJ KKA. .'KV'          Desktop for Linux: NIRI Desktop - Centos 10 - Windows 11
+     A. . .4KKKK LJ KKKKA. . .4         
+     KKA. 'KKKKK LJ KKKKK' .4KK         Mail: vinberg@duck.com
+     KKSSA. VKKK LJ KKKV .4SSKK         
+              <><><><>                  Download Centos here: https://github.com/vinberg88/centos/releases
+               'MKKM'   
+                 ''                     More desktops for WSL. https://github.com/vinberg88
+
+                                        
+About CENTOS 10 STREAM for WSL2 - https://www.centos.org - 2026
+
+Download Centos 10 Stream here: https://github.com/vinberg88/centos/releases
+
+The CentOS Linux distribution is a stable, predictable,
+manageable and reproducible platform derived from the
+sources of Red Hat Enterprise Linux (RHEL). We are now
+looking to expand on that by creating the resources needed
+by other communities to come together and be able to build
+on the CentOS Linux platform. And today we start the process
+by delivering a clear governance model, increased 
+transparency and access. In the coming weeks we aim to 
+publish our own roadmap that includes variants of
+the core CentOS Linux. The CentOS Project is a 
+community-driven free software effort focused around
+the goal of providing a rich base platform for open 
+source communities to build upon. We will provide a 
+development framework for cloud providers, the hosting 
+community, and scientific data processing, as a few examples.
+We work with several ‘upstream’ communities to help them layer
+and distribute their software more effectively on a 
+platform they can rely on.
+
+About NIRI - https://duxlabs.dev - 2026
+
+Niri is not your typical tiling window manager. It describes itself
+as a "scrollable tiling Wayland compositor," and that one word, 
+scrollable changes everything. Traditional tiling WMs like i3 or Sway
+divide your screen into a fixed grid. Every time you open a new window,
+all the existing ones get reshuffled and resized. If you have ever
+lost track of your editor because Firefox decided to squish it into
+a 200-pixel-wide column, you know exactly how jarring that can be. Niri
+works differently. Windows are arranged in columns on an infinite 
+horizontal strip that extends to the right. Opening a new window never 
+causes existing windows to resize. You simply scroll sideways to bring
+other windows into view, much like flipping through pages on a tablet.
+
+New page for WSL. Under DEV: https://github.com/vinberg88
+
+WSL, which stands for Windows Subsystem for Linux, is a
+compatibility layer created by Microsoft that permits
+users to operate a Linux Environment directly on a
+Windows system without requiring a virtual machine or
+a dual-boot configuration.
+
+------------------------------------------------------
+
+TIME TO START INSTALL OF NIRI DESKTOP AND CENTOS 10 STREAM VIA WINDOWS 11 - WSL2 - 2026
+
+Download Centos 10 STREAM here: https://github.com/vinberg88/centos/releases
+
+After download press Blue Icon and you will setup user and CENTOS 10 STREAM for WSL2.
+
+------------------------------------------------------
+
+First thing after CENTOS 10 is installd - Set Password for root and user - Use same password.
+
+Next copy and paste this to terminal. Change adolf to your username.
+
+cd
+sudo passwd adolf
+sudo passwd root
+
+------------------------------------------------------
+
+Make Repos faster for Centos 10 Stream.
+
+sudo nano /etc/dnf/dnf.conf
+
+and add this to lines to terminal
+
+max_parallel_downloads=15
+fastestmirror=true
+
+------------------------------------------------------
+
+Add this Repos to CENTOS 10 STREAM - Coughlan
+
+sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
+sudo /usr/bin/crb enable
+
+sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terrael$releasever' terra-release
+
+sudo dnf install distribution-gpg-keys
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-free-el-$(rpm -E %rhel)
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-el-$(rpm -E %rhel)
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/free/el/rpmfusion-free-release-$(rpm -E %rhel).noarch.rpm
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/nonfree/el/rpmfusion-nonfree-release-$(rpm -E %rhel).noarch.rpm
+
+------------------------------------------------------
+
+Paste in terminal - Update CENTOS 10 - NIRI
+
+sudo dnf upgrade --refresh
+
+------------------------------------------------------
+
+
+                 ..                     Centos 10 Stream and NIRI
+               .PLTJ.                   
+              <><><><>                  OS: Windows 11 Pro for Workstations (26H2) x86_64
+     KKSSV' 4KKK LJ KKKL.'VSSKK 
+     KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
+     V' ' 'VKKKK LJ KKKKV' ' 'V         
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.5.0)
+   . KKKKKA.' 'V LJ V' '.4KKKKK .       
+ .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+<QDD ++++++++++++  ++++++++++++ GFD>    
+ 'VD KKKKKKKK'.. LJ ..'KKKKKKKK FV      MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+   ' VKKKKK'. .4 LJ K. .'KKKKKV '       
+      'VK'. .4KK LJ KKA. .'KV'          Desktop for Linux: NIRI Desktop - Centos 10 - Windows 11
+     A. . .4KKKK LJ KKKKA. . .4         
+     KKA. 'KKKKK LJ KKKKK' .4KK         Mail: vinberg@duck.com
+     KKSSA. VKKK LJ KKKV .4SSKK         
+              <><><><>                  Download Centos here: https://github.com/vinberg88/centos
+               'MKKM'   
+                 ''                     More desktops for WSL. https://github.com/vinberg88
+                                        
+                                        
+---------------------------------------
+
+
+sudo dnf install git wget curl nano sudo bash
+
+
+
+Install DMS its nice for NIRI - Centos 10.3 - 2026
+
+
+curl -fsSL https://install.danklinux.com | sh
+
+
+NOTE - SELECT Alacritty for terminal for NIRI.
+
+
+---------------------------------------
+
+Install fastfetch for CENTOS 10 STREAM and NIRI - Extra install mpv player so we have MEDIA =)
+
+sudo dnf install fastfetch mpv -y
+
+Put this in terminal to Test: fastfetch
+
+------------------------------------------------------
+
+                                            Desktop for Linux: NIRI Desktop - Centos 10 - Windows 11
+           .MMM..:MMMMMMM                   
+          MMMMMMMMMMMMMMMMMM                MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026
+          MMMMMMMMMMMMMMMMMMMM.             
+         MMMMMMMMMMMMMMMMMMMMMM             OS: Windows 11 Pro for Workstations (26H2) x86_64
+        ,MMMMMMMMMMMMMMMMMMMMMM:            
+        MMMMMMMMMMMMMMMMMMMMMMMM            OS: CentOS Stream 10 (Coughlan) x86_64
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.5.0)
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .          
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+MMMMMMMMMMM.                     MMMM       
+`MMMMMMMMMMMMM.                 ,MMMMM.     Mail: vinberg@duck.com
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    Download Centos here: https://github.com/vinberg88/centos
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     More desktops for WSL. https://github.com/vinberg88
+            `MMMMMMMMMMMMMMMMMMMMMMMM:      
+                ``MMMMMMMMMMMMMMMMM'        Old page WSL: https://github.com/vinberg88/opensuse                                                                              
+
+---------------------------------------
+
+Install Google Chrome - work werry god via Centos 10 and NIRI
+
+sudo dnf install yum wget git curl
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
+sudo yum install ./google-chrome-stable_current_*.rpm -y
+sudo yum update google-chrome-stable
+
+---------------------------------------
+
+Install Visual studio code from Microsoft - Centos 10 - 2026
+
+wget https://www.knulla.org/scripts/code-1.95.3-1731513157.el8.x86_64.rpm
+sudo dnf install ./code-1.95.3-1731513157.el8.x86_64.rpm -y
+
+---------------------------------------
+
+Listen to sounds via Blanket when you are working - Centos 10 - 2026
+
+wget https://www.swehub.com/blanket/blanket-0.8.0-1.noarch.rpm
+sudo dnf install ./blanket-0.8.0-1.noarch.rpm -y
+
+---------------------------------------
+
+Now lets install Spotify From Sweden - Centos 10 and NIRI - WSL - 2026
+
+sudo dnf config-manager --add-repo=https://negativo17.org/repos/epel-spotify.repo
+
+sudo dnf -y install spotify-client
+
+---------------------------------------
+
+Install Gimp for Centos 10 so we can PIANT - NIRI
+
+sudo dnf copr enable jridky/gimp10 rhel-10-x86_64 -y
+
+sudo dnf install gimp -y
+
+---------------------------------------
+
+Install gnome terminal for NIRI
+
+wget https://www.rpmfind.net/linux/opensuse/distribution/leap/16.1/repo/oss/x86_64/gnome-terminal-3.56.2-bp161.1.5.x86_64.rpm
+
+sudo dnf install ./gnome-terminal-3.56.2-bp161.1.5.x86_64.rpm
+
+---------------------------------------
+
+                                            Desktop for Linux: NIRI Desktop - Centos 10 - Windows 11
+           .MMM..:MMMMMMM                   
+          MMMMMMMMMMMMMMMMMM                MEDIA MATTIAS VINBERG - STOCKHOLM - SWEDEN - 2026
+          MMMMMMMMMMMMMMMMMMMM.             
+         MMMMMMMMMMMMMMMMMMMMMM             OS: Windows 11 Pro for Workstations (26H2) x86_64
+        ,MMMMMMMMMMMMMMMMMMMMMM:            
+        MMMMMMMMMMMMMMMMMMMMMMMM            OS: CentOS Stream 10 (Coughlan) x86_64
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM            
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.           Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.3.0)
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .          
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.        Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+MMMMMMMMMMM.                     MMMM       
+`MMMMMMMMMMMMM.                 ,MMMMM.     Mail: mattiasvinberg@duck.com
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM.    
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM    Download Centos here: https://github.com/vinberg88/centos
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM:    
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM     More desktops for WSL. https://github.com/vinberg88
+            `MMMMMMMMMMMMMMMMMMMMMMMM:      
+                ``MMMMMMMMMMMMMMMMM'        Old page WSL: https://github.com/vinberg88/opensuse       
+
+
+---------------------------------------
+
+Install LibreOffice for Centos 10 stream via FlatPAK
+
+Copy and paste: sudo dnf install flatpak* -y --skip-broken --nobest
+
+Copy and paste: sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+Copy and paste: sudo flatpak install flathub org.libreoffice.LibreOffice
+
+Copy and paste: sudo flatpak install flathub com.rafaelmardojai.Blanket
+
+Copy and paste: sudo flatpak install flathub com.danklinux.dankcalendar
+
+---------------------------------------
+
+COPY AND PASTE FOR Centos 10 and NIRI - 2026 - WSL - LinuX - Windows 11 - Sweden - 2026
+
+BEST ICONS FOR NIRI FOR FREE =] Tokyonight-Dark i will send some Money.
+
+wget https://www.xhamster.nu/Tokyonight-Dark-Icons.zip
+sudo mkdir -p ~/.local/share/Icons
+sudo unzip Tokyonight-Dark-Icons.zip -d ~/.local/share/icons/
+
+Works Perfect for Redhat and NIRI / GNOME - 2026 - ✔
+
+------------------------------------------------------
+
+🔟 Centos 10 -  Restart LINUX - Restart Centos 10 - Restart LINUX - Restart Centos Stream 🔟 
+
+------------------------------------------------------
+
+Time to start NIRI Desktop via CENTOS 10 STREAM and WSL2 - 2026
+
+
+Copy and paste in terminal: niri-session
+
+
+-----------------------------------
+
+Regards Mattias Vinberg - CentOS Stream 10 - NIRI - Linux - Microsoft - Windows 11 - Sweden - CentOS - 2026
+
+                 ..                     Centos 10 Stream and NIRI
+               .PLTJ.                   
+              <><><><>                  OS: Windows 11 Pro for Workstations (26H2) x86_64
+     KKSSV' 4KKK LJ KKKL.'VSSKK 
+     KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
+     V' ' 'VKKKK LJ KKKKV' ' 'V         
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.3.0)
+   . KKKKKA.' 'V LJ V' '.4KKKKK .       
+ .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+<QDD ++++++++++++  ++++++++++++ GFD>    
+ 'VD KKKKKKKK'.. LJ ..'KKKKKKKK FV      MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+   ' VKKKKK'. .4 LJ K. .'KKKKKV '       
+      'VK'. .4KK LJ KKA. .'KV'          Desktop for Linux: NIRI Desktop - Centos 10 - Windows 11
+     A. . .4KKKK LJ KKKKA. . .4         
+     KKA. 'KKKKK LJ KKKKK' .4KK         Mail: vinberg@duck.com
+     KKSSA. VKKK LJ KKKV .4SSKK         
+              <><><><>                  Download Centos here: https://github.com/vinberg88/centos
+               'MKKM'   
+                 ''                     More desktops for WSL. https://github.com/vinberg88
+
+❤ Thank you for being a part of the CentOS Stream 10 (Coughlan) and MATE desktop for WSL2 ❤
+
+CentOS Stream 10 (Coughlan) is an Enterprise Linux distro, binary compatible with RHEL®, and guided and built by the Community - 2026
+                                        
+------------------------------------------------------
