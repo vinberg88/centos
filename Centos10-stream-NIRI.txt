@@ -2,7 +2,7 @@ Centos 10 and NIRI - Install NIRI via Centos 10 - WSL2 - X410 - Windows 11 - Lin
 
 
 How to install NIRI via CentOS Stream 10 - TEXT Via GitHUB.
-Comming Zone…. 
+https://github.com/vinberg88/centos/blob/main/Centos10-stream-NIRI.txt
 
 How to install NIRI via CentOS Stream 10 - MOVIE Via YouTUBE.
 Comming Zone….    
