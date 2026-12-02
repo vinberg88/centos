@@ -4,6 +4,45 @@
 <img width="582" height="214" alt="centos" src="https://github.com/user-attachments/assets/a83fda61-b4b9-4ce8-bce6-3c70517e54af" />
 </p>
 
+Download Centos 10 Stream here: https://github.com/vinberg88/centos/releases
+
+---
+
+# Centos 10 via NIRI - WSL - Windows 11
+
+How to install NIRI via Centos for WSL - [`READ HERE`](Centos10-stream-NIRI.txt)
+
+How to install NIRI via Centos for WSL - YouTUBE - [`READ HERE`](https://www.youtube.com/@mattiasvinberg) - Comming SONE
+
+<p align="center">
+<a href="https://github.com/vinberg88/centos/blob/main/Centos10-stream-NIRI.txt">
+<img width="1920" height="1080" alt="Centos10-stream-NIRI" src="https://github.com/user-attachments/assets/a6794ab3-d122-4e8a-a203-a47e4c0d05fa" />
+</p>
+
+About NIRI - https://duxlabs.dev - 2026
+
+Niri is not your typical tiling window manager. It describes itself as a "scrollable tiling Wayland compositor," and that one word, 
+scrollable changes everything. Traditional tiling WMs like i3 or Sway divide your screen into a fixed grid. Every time you open a new window,
+all the existing ones get reshuffled and resized. If you have ever lost track of your editor because Firefox decided to squish it into
+a 200-pixel-wide column, you know exactly how jarring that can be. Niri works differently. Windows are arranged in columns on an infinite 
+horizontal strip that extends to the right. Opening a new window never causes existing windows to resize. You simply scroll sideways to bring
+other windows into view, much like flipping through pages on a tablet.
+
+
+About CENTOS 10 STREAM for WSL2 - https://www.centos.org - 2026
+
+The CentOS Linux distribution is a stable, predictable, manageable and reproducible platform derived from the
+sources of Red Hat Enterprise Linux (RHEL). We are now looking to expand on that by creating the resources needed
+by other communities to come together and be able to build on the CentOS Linux platform. And today we start the process
+by delivering a clear governance model, increased transparency and access. In the coming weeks we aim to 
+publish our own roadmap that includes variants of the core CentOS Linux. The CentOS Project is a 
+community-driven free software effort focused around the goal of providing a rich base platform for open 
+source communities to build upon. 
+
+Regards Mattias Vinberg - CentOS Stream 10 - NIRI - Linux - Windows 11 - Sweden - CentOS - 2026
+
+---
+
 # Centos 10 via KDE 6 - WSL - Windows 11
 
 How to install KDE 6 via Centos for WSL - Text via GitHUB [`READ HERE`](Centos10-stream-KDE6.txt)
@@ -28,6 +67,7 @@ that the best Free Open Source Software has to offer. KDE
 Plasma is a Desktop for next life =)
 
 ---
+
 More desktop via WSL and Centos 10 will come for microsoft later. KDE, Gnome, Xfce and Mate desktop.
 
 <p align="center">
