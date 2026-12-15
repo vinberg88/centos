@@ -8,6 +8,15 @@ Download Centos 10 Stream here: https://github.com/vinberg88/centos/releases
 
 ---
 
+# CENOTOS 10 via GNOME - WSL - Windows 11 - 2026
+
+How to install GNOME 49 via via CENTOS 10 - [`READ HERE`](Centos10-stream-NIRI.txt)
+
+
+---
+
+
+
 # Centos 10 via NIRI - WSL - Windows 11
 
 How to install NIRI via Centos for WSL - [`READ HERE`](Centos10-stream-NIRI.txt)
