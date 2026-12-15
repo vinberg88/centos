@@ -6,7 +6,7 @@
 
 Download Centos 10 Stream here: https://github.com/vinberg88/centos/releases
 
-https://github.com/vinberg88/centos/blob/main/Centos10-GNOME.txt
+
 
 ---
 
