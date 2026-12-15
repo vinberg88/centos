@@ -11,6 +11,8 @@ and more to see what suits your setup best. These guides are based on my own tes
 
 Download Centos 10 Stream here: https://github.com/vinberg88/centos/releases
 
+Download Centos 9 Stream here: https://github.com/vinberg88/centos/releases
+
 ---
 
 # CENTOS 10 via GNOME - WSL - Windows 11
