@@ -1,0 +1,515 @@
+CENTOS 10 and GNOME 49 - WSL - Install GNOME 49 via CENTOS 10 - X410 - Windows 11 - Linux - 2026
+
+How to install GNOME 49 via via CENTOS 10 - TEXT VIA GITHUB
+Coming SONE... 
+
+How to install GNOME 49 via CENTOS 10 - MOVIE VIA YOUTUBE
+Coming SONE... 
+
+Install CENTOS 10 via this: https://github.com/vinberg88/centos
+
+TOOLS THAT I USE FOR WSL and WINDOWS 11 - CENTOS 10 AND GNOME 49
+
+Raft WSL is a powerful tool for managing Windows Subsystem Linux Distros.
+https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+Use X410 - X Server for Windows 11 and it works well.
+https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
+
+WSL UI - This tool is free and works like Raft WSL for WSL.
+https://apps.microsoft.com/detail/9p8548knj2m9?hl=sv-SE&gl=SE
+
+
+                 ..                     Centos 10 Stream and GNOME - 2026
+               .PLTJ.                   
+              <><><><>                  OS: Windows 11 Pro for Workstations (26H2) x86_64
+     KKSSV' 4KKK LJ KKKL.'VSSKK 
+     KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
+     V' ' 'VKKKK LJ KKKKV' ' 'V         
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+   . KKKKKA.' 'V LJ V' '.4KKKKK .       
+ .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
+<QDD ++++++++++++  ++++++++++++ GFD>    
+ 'VD KKKKKKKK'.. LJ ..'KKKKKKKK FV      MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+   ' VKKKKK'. .4 LJ K. .'KKKKKV '       
+      'VK'. .4KK LJ KKA. .'KV'          Desktop for Linux: GNOME - Centos 10 - Windows 11
+     A. . .4KKKK LJ KKKKA. . .4         
+     KKA. 'KKKKK LJ KKKKK' .4KK         Mail: vinberg@duck.com
+     KKSSA. VKKK LJ KKKV .4SSKK         
+              <><><><>                  Download Centos here: https://github.com/vinberg88/centos
+               'MKKM'   
+                 ''                     More desktops for WSL. https://github.com/vinberg88
+
+
+About CENTOS 10 STREAM for WSL2 - https://www.centos.org - 2026
+
+Download Centos 10 Stream: https://github.com/vinberg88/centos/releases
+
+The CentOS Linux distribution is a stable, predictable,
+manageable and reproducible platform derived from the
+sources of Red Hat Enterprise Linux (RHEL). We are now
+looking to expand on that by creating the resources needed
+by other communities to come together and be able to build
+on the CentOS Linux platform. And today we start the process
+by delivering a clear governance model, increased 
+transparency and access. In the coming weeks we aim to 
+publish our own roadmap that includes variants of
+the core CentOS Linux. The CentOS Project is a 
+community-driven free software effort focused around
+the goal of providing a rich base platform for open 
+source communities to build upon. We will provide a 
+development framework for cloud providers, the hosting 
+community, and scientific data processing, as a few examples.
+We work with several ‘upstream’ communities to help them layer
+and distribute their software more effectively on a 
+platform they can rely on.
+
+About GNOME desktop - https://www.gnome.org
+
+GNOME is designed to help you have the best possible computing
+experience. Every aspect of GNOME has been crafted to fit together
+as a harmonious whole, providing a consistent and integrated 
+experience. Our attention to detail means a smooth and polished
+product that lets you do the things you want without getting
+in the way. GNOME is satisfying to use and beautiful to behold.
+GNOME provides a focused working environment that helps you get
+things done. It is packed with features that will make you more
+productive: a powerful search feature that helps you access all
+your work from one place; side-by-side windows that make it easy
+to view several documents at the same time; seamless integration
+with online accounts which allows you to access all your data in
+one place; and a messaging system that comfortably deals with 
+notifications, letting you quickly respond in place or return to 
+them in a convenient time. Gnome desktop is my favorite!
+
+ABOUT WSL for WINDOWS via GITHUB - MY PAGE - https://vinberg88.github.io
+
+Page for projects for WSL - https://github.com/vinberg88
+
+WSL stands for Windows Subsystem for Linux, a feature of Windows that
+allows users to run a Linux environment directly on their Windows
+machine without needing a separate virtual machine or dual-booting.
+
+Find More Stuff for WSL and Linux. Desktops for WSL - https://github.com/vinberg88
+
+------------------------------------------------------
+
+Download Centos 10 Stream for WSL: https://github.com/vinberg88/centos/releases
+
+Lets start install for GNOME via CENTOS 10 and WSL.
+
+------------------------------------------------------
+
+Set passwords for your USER and ROOT ✅ Do this as ROOT USER ✅
+
+Copy and paste in terminal - root user: passwd adolf
+
+Copy and paste in terminal - root user: passwd root
+
+------------------------------------------------------
+
+NOTE - RESTART CENTOS 10 and login as NORMAL USER
+
+------------------------------------------------------
+
+Install nano, sudo, wget and dnf-plugins-core for CENTOS 10
+
+sudo dnf check-update
+sudo dnf install dnf-utils -y
+sudo dnf install dnf-plugins-core -y
+sudo dnf install sudo -y
+sudo dnf install wget -y
+sudo dnf install nano -y
+
+Open this file via nano: sudo nano /etc/dnf/dnf.conf
+
+Add the following line: max_parallel_downloads=10 and fastestmirror=True in bottom in nano.
+
+max_parallel_downloads=10
+fastestmirror=True
+
+------------------------------------------------------
+
+Add this Repos to CENTOS 10 AND GNOME
+
+sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
+sudo /usr/bin/crb enable
+
+sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terrael$releasever' terra-release
+
+sudo dnf install distribution-gpg-keys
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-free-el-$(rpm -E %rhel)
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-el-$(rpm -E %rhel)
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/free/el/rpmfusion-free-release-$(rpm -E %rhel).noarch.rpm
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/nonfree/el/rpmfusion-nonfree-release-$(rpm -E %rhel).noarch.rpm
+
+------------------------------------------------------
+
+Paste in terminal - Update CENTOS 10 and make CENTOS ready for GNOME.
+
+sudo dnf upgrade --refresh --allowerasing --nobest --skip-broken -y
+
+------------------------------------------------------
+
+                 ..                     Centos 10 Stream and GNOME
+               .PLTJ.                   
+              <><><><>                  OS: Windows 11 Pro for Workstations (26H2) x86_64
+     KKSSV' 4KKK LJ KKKL.'VSSKK 
+     KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
+     V' ' 'VKKKK LJ KKKKV' ' 'V         
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+   . KKKKKA.' 'V LJ V' '.4KKKKK .       
+ .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
+<QDD ++++++++++++  ++++++++++++ GFD>    
+ 'VD KKKKKKKK'.. LJ ..'KKKKKKKK FV      MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+   ' VKKKKK'. .4 LJ K. .'KKKKKV '       
+      'VK'. .4KK LJ KKA. .'KV'          Desktop for Linux: GNOME Desktop - Centos 10 - Windows 11
+     A. . .4KKKK LJ KKKKA. . .4         
+     KKA. 'KKKKK LJ KKKKK' .4KK         Mail: vinberg@duck.com 
+     KKSSA. VKKK LJ KKKV .4SSKK         
+              <><><><>                  Download Centos here: https://github.com/vinberg88/centos
+               'MKKM'   
+                 ''                     More desktops for WSL. https://github.com/vinberg88
+
+------------------------------------------------------
+
+Install some Programs - Centos 10 and GNOME desktop
+
+sudo dnf install git wget curl bash pipx dracut net-tools dbus-x11 dbus* systemd procps bind-utils iproute iputils nmap-ncat --skip-broken --nobest --allowerasing
+
+------------------------------------------------------
+
+Time to install GNOME 49 for Centos 10.
+
+sudo dnf groupinstall -y "Server with GUI" --allowerasing --skip-broken --nobest
+
+sudo dnf groupinstall "Workstation" "GNOME Server Defaults" "GNOME Desktop Environment" --allowerasing --skip-broken --nobest
+
+sudo dnf install -y gnome-extensions-* gnome-extensions-app gnome-shell-extension-dash-to-dock -y
+
+sudo dnf install -y gnome-shell-extension-window-list dconf-editor -y
+
+sudo dnf install gnome* --skip-broken --nobest -y
+
+------------------------------------------------------
+
+Basic Programs för GNOME 49 and CENTOS 10 - Install all programs.
+
+sudo dnf install git systemd* wget curl bash pipx xorg net-tools dbus-x11 dbus* yum -y --skip-broken
+
+sudo dnf install xorg* x11* -y --nobest --allowerasing --skip-broken
+
+sudo dnf install llvm dialog rsync gdm* --allowerasing --skip-broken --nobest
+
+sudo dnf install dconf* npm* git wget curl nano bash pipx net-tools dbus-x11 dbus* -y --allowerasing --skip-broken --nobest -y
+
+sudo dnf install rpm* yum* librepo pip* --allowerasing --nobest --skip-broken -y
+
+sudo dnf group install "System-Tools" "Base" "Standard" "Multimedia" "Sound and Video" --allowerasing --nobest --skip-broken
+
+------------------------------------------------------
+
+Upgrade all for CENTOS 10 AND GNOME 49 - Set GNOME Desktop for CENTOS 10.
+
+sudo dnf upgrade --refresh --allowerasing --nobest --skip-broken -y
+
+sudo echo -e "DESKTOP=GNOME\nPREFERRED=gnome-session" > sudo /etc/sysconfig/desktop
+
+------------------------------------------------------
+
+Install GNOME for CENTOS 10 - just look so all works...
+
+sudo dnf groupinstall "Workstation" "Base" -y --allowerasing --nobest --skip-broken
+
+Run this after installation: sudo systemctl daemon-reload
+
+------------------------------------------------------
+
+Install qt5 / qt6 and ffmpeg for CENTOS 10 and GNOME desktop
+
+sudo dnf install qt5* qt6* ffmpeg* x11* xorg* weston* mesa* wayland* -y --allowerasing --nobest --skip-broken
+
+------------------------------------------------------
+
+Install fastfetch - like Neofetch but faster for CENTOS 10 STREAM and GNOME 49
+
+sudo dnf install fastfetch
+
+Put this in terminal to Test: fastfetch
+
+                 ..                     Centos 10 Stream and GNOME
+               .PLTJ.                   
+              <><><><>                  OS: Windows 11 Pro for Workstations (26H2) x86_64
+     KKSSV' 4KKK LJ KKKL.'VSSKK 
+     KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
+     V' ' 'VKKKK LJ KKKKV' ' 'V         
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+   . KKKKKA.' 'V LJ V' '.4KKKKK .       
+ .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
+<QDD ++++++++++++  ++++++++++++ GFD>    
+ 'VD KKKKKKKK'.. LJ ..'KKKKKKKK FV      MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+   ' VKKKKK'. .4 LJ K. .'KKKKKV '       
+      'VK'. .4KK LJ KKA. .'KV'          Desktop for Linux: GNOME Desktop - Centos 10 - Windows 11
+     A. . .4KKKK LJ KKKKA. . .4         
+     KKA. 'KKKKK LJ KKKKK' .4KK         Mail: vinberg@duck.com
+     KKSSA. VKKK LJ KKKV .4SSKK         
+              <><><><>                  Download Centos here: https://github.com/vinberg88/centos
+               'MKKM'   
+                 ''                     More desktops for WSL. https://github.com/vinberg88
+
+------------------------------------------------------
+
+Install google-chrome - paste all under this paragraph in terminal - CENTOS 10 AND GNOME 49.
+
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
+sudo yum install ./google-chrome-stable_current_*.rpm -y
+sudo yum update google-chrome-stable
+
+------------------------------------------------------
+
+Install CODE Visual studio code - 2026 - Microsoft - CENTOS 10 - GNOME 49
+
+wget https://www.knulla.org/scripts/code-1.95.3-1731513157.el8.x86_64.rpm
+sudo dnf install ./code-1.95.3-1731513157.el8.x86_64.rpm -y
+
+------------------------------------------------------
+
+Listen to sounds -- Blanket -- CENTOS 10 -- GNOME 49 -- 2026
+
+wget https://www.swehub.com/blanket/blanket-0.8.0-1.noarch.rpm
+sudo dnf install ./blanket-0.8.0-1.noarch.rpm -y
+
+------------------------------------------------------
+
+Install Flatpak for CENTOS 10 and GNOME 49
+
+sudo dnf install flatpak* -y --skip-broken --nobest
+
+sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+------------------------------------------------------
+
+Now install LIBREOFFICE via Flatpak - Install BLANKET so all works =)
+
+sudo flatpak install flathub org.libreoffice.LibreOffice
+
+sudo flatpak install flathub com.rafaelmardojai.Blanket
+
+sudo flatpak install flathub com.mattjakeman.ExtensionManager
+
+------------------------------------------------------
+
+Install CAVA if you want =)
+
+wget https://abf-downloads.openmandriva.org/6.0/repository/x86_64/main/release/cava-0.10.3-1-omv2590.x86_64.rpm
+
+sudo dnf install ./cava-0.10.3-1-omv2590.x86_64.rpm
+
+Run cava form centos 10 terminal: sudo cava
+
+------------------------------------------------------
+
+Now lets install Spotify From Sweden - CENTOS 10 and GNOME 49
+
+sudo dnf config-manager --add-repo=https://negativo17.org/repos/epel-spotify.repo
+
+sudo dnf -y install spotify-client
+
+------------------------------------------------------
+
+Gimp for CENTOS 10 AND GNOME 49
+
+sudo dnf copr enable jridky/gimp10 rhel-10-x86_64 -y
+
+sudo dnf install gimp -y
+
+------------------------------------------------------
+
+                 ..                     Centos 10 Stream and GNOME
+               .PLTJ.                   
+              <><><><>                  OS: Windows 11 Pro for Workstations (26H2) x86_64
+     KKSSV' 4KKK LJ KKKL.'VSSKK 
+     KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
+     V' ' 'VKKKK LJ KKKKV' ' 'V         
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+   . KKKKKA.' 'V LJ V' '.4KKKKK .       
+ .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
+<QDD ++++++++++++  ++++++++++++ GFD>    
+ 'VD KKKKKKKK'.. LJ ..'KKKKKKKK FV      MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+   ' VKKKKK'. .4 LJ K. .'KKKKKV '       
+      'VK'. .4KK LJ KKA. .'KV'          Desktop for Linux: GNOME Desktop - Centos 10 - Windows 11
+     A. . .4KKKK LJ KKKKA. . .4         
+     KKA. 'KKKKK LJ KKKKK' .4KK         Mail: vinberg@duck.com
+     KKSSA. VKKK LJ KKKV .4SSKK         
+              <><><><>                  Download Centos here: https://github.com/vinberg88/centos
+               'MKKM'   
+                 ''                     More desktops for WSL. https://github.com/vinberg88
+
+------------------------------------------------------
+
+Tokyonight theme for GNOME and CENTOS 10
+
+sudo dnf install gtk* sassc gnome-shell -y --nobest --skip-broken
+
+git clone https://github.com/Fausto-Korpsvart/Tokyonight-GTK-Theme.git Tokyonight
+cd Tokyonight
+cd themes
+./install.sh
+cd
+
+------------------------------------------------------
+
+Copy and Paste in terminal for CENTOS 10 AND GNOME desktop
+
+xdg-user-dirs-update
+sudo systemctl set-default graphical.target
+sudo ln -fs /usr/lib/systemd/system/graphical.target /etc/systemd/system/default.target
+
+------------------------------------------------------
+
+Paste this one time in Console - CENTOS 10 STREAM - GNOME 49
+
+sudo mkdir /run/user/1000 && sudo chmod 700 /run/user/1000 && sudo chown $(whoami): /run/user/1000
+
+------------------------------------------------------
+
+Redhat 10 - Add this lines to terminal. GNOME 49 and CENTOS 10
+
+Type this in terminal and put your username there - replace adolf - sudo loginctl enable-linger adolf
+
+------------------------------------------------------
+
+Install some more programs for GNOME 49 and CENTOS 10
+
+sudo dnf install dconf-editor curl wget git bash* zeal* qt5* gtk* librepo* --nobest --skip-broken -y
+
+------------------------------------------------------
+
+COPY AND PASTE FOR CENTOS 10 AND GNOME 49 - 2026 - WSL - LinuX - Windows 11 - Sweden - CENTOS 10
+
+BEST ICONS FOR GNOME FOR FREE =] Tokyonight-Dark i will send some Money.
+
+
+wget https://www.xhamster.nu/Tokyonight-Dark-Icons.zip
+
+sudo mkdir -p ~/.local/share/Icons
+
+sudo unzip Tokyonight-Dark-Icons.zip -d ~/.local/share/icons/
+
+
+Works Perfect for Centos 10 and GNOME - 2026 - ✔
+
+------------------------------------------------------
+
+Fix IP problem for X410. Cant find screen problem. Look for ip adress in windows terminal / PowerShell: ipconfig
+
+OPEN POWERSHELL FROM MICROSOFT AND TYPE: ipconfig
+
+NOTE - Importent to look for ip. Last lines are IP-numbers for WSL in POWERSHELL so x410 works.
+
+SAVA IP-ADRESS FROM POWERSHELL HERE: 172.26.64.1
+
+NOW GO BACK TO CENTOS 10 Terminal and paste this.
+
+sudo systemctl unmask systemd-resolved.service
+sudo systemctl enable systemd-resolved.service
+
+sudo ls -l /etc/resolv.conf
+sudo mv /etc/resolv.conf /tmp/resolv.conf.bak
+sudo nano /etc/resolv.conf
+
+nameserver 172.26.64.1  <-- put your ip here from POWERSHELL and add nameserver.
+
+sudo chattr +i /etc/resolv.conf
+sudo systemctl restart systemd-resolved
+sudo cat /etc/resolv.conf
+
+DONE - Alot of problem fixed CENTOS 10 and GNOME 49 for WSL and WINDOWS 11 - 2026
+
+------------------------------------------------------
+
+                 ..                     Centos 10 Stream and GNOME
+               .PLTJ.                   
+              <><><><>                  OS: Windows 11 Pro for Workstations (26H2) x86_64
+     KKSSV' 4KKK LJ KKKL.'VSSKK 
+     KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
+     V' ' 'VKKKK LJ KKKKV' ' 'V         
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+   . KKKKKA.' 'V LJ V' '.4KKKKK .       
+ .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
+<QDD ++++++++++++  ++++++++++++ GFD>    
+ 'VD KKKKKKKK'.. LJ ..'KKKKKKKK FV      MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+   ' VKKKKK'. .4 LJ K. .'KKKKKV '       
+      'VK'. .4KK LJ KKA. .'KV'          Desktop for Linux: GNOME Desktop - Centos 10 - Windows 11
+     A. . .4KKKK LJ KKKKA. . .4         
+     KKA. 'KKKKK LJ KKKKK' .4KK         Mail: vinberg@duck.com
+     KKSSA. VKKK LJ KKKV .4SSKK         
+              <><><><>                  Download Centos here: https://github.com/vinberg88/centos
+               'MKKM'   
+                 ''                     More desktops for WSL. https://github.com/vinberg88
+
+------------------------------------------------------
+
+MAKE THIS SMALL SCRIPT FOR GNOME 49 AND CENTOS 10 - 2026
+
+In terminal type: sudo nano ~/.bash_CENTOS_desktop
+
+Paste this small script in terminal and save and quit nano.
+
+export XDG_SESSION_TYPE=x11
+export XDG_SESSION_CLASS=user
+export GDK_BACKEND=x11
+
+export LIBGL_ALWAYS_SOFTWARE=1
+
+------------------------------------------------------
+
+Restart CENTOS 10 - RESTART CENTOS 10 - RESTART CENTOS 🔟
+
+------------------------------------------------------
+
+Time to start GNOME 49 and CENTOS 10 FOR WSL =]
+
+
+NOTE - FIRST STARR X410 XSERVER THEN YOU START CENTOS 10 TERMINAL.
+
+
+Paste in terminal: export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2; exit;}'):0.0
+
+Paste in terminal: . ~/.bash_CENTOS_desktop
+
+Paste in terminal: xhost +
+
+Paste in terminal: dbus-launch gnome-session
+
+
+NOTE: IT TAKE SOME TIME TO START FIRST ROUND FOR GNOME 49 - CENTOS 10 - JUST WAIT REDHAT WORKS WELL UNDER WSL AND GNOME 49 =)
+
+------------------------------------------------------
+
+Regards Mattias Vinberg - CENTOS 10 - GNOME 49 - X410 - Linux - Windows 11 - Sweden - 2026
+
+                 ..                     Centos 10 Stream and GNOME
+               .PLTJ.                   
+              <><><><>                  OS: Windows 11 Pro for Workstations (26H2) x86_64
+     KKSSV' 4KKK LJ KKKL.'VSSKK 
+     KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
+     V' ' 'VKKKK LJ KKKKV' ' 'V         
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+   . KKKKKA.' 'V LJ V' '.4KKKKK .       
+ .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
+<QDD ++++++++++++  ++++++++++++ GFD>    
+ 'VD KKKKKKKK'.. LJ ..'KKKKKKKK FV      MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - 2026
+   ' VKKKKK'. .4 LJ K. .'KKKKKV '       
+      'VK'. .4KK LJ KKA. .'KV'          Desktop for Linux: GNOME Desktop - Centos 10 - Windows 11
+     A. . .4KKKK LJ KKKKA. . .4         
+     KKA. 'KKKKK LJ KKKKK' .4KK         Mail: vinberg@duck.com
+     KKSSA. VKKK LJ KKKV .4SSKK         
+              <><><><>                  Download Centos here: https://github.com/vinberg88/centos
+               'MKKM'   
+                 ''                     More desktops for WSL. https://github.com/vinberg88
+
+------------------------------------------------------
+
+❤ Thank you for being a part of the CENTOS 10 and GNOME Project for WSL2 ❤
+
