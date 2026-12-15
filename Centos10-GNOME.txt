@@ -1,7 +1,7 @@
 CENTOS 10 and GNOME 49 - WSL - Install GNOME 49 via CENTOS 10 - X410 - Windows 11 - Linux - 2026
 
 How to install GNOME 49 via via CENTOS 10 - TEXT VIA GITHUB
-Coming SONE... 
+https://github.com/vinberg88/centos/blob/main/Centos10-GNOME.txt
 
 How to install GNOME 49 via CENTOS 10 - MOVIE VIA YOUTUBE
 Coming SONE... 
