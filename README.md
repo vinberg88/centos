@@ -17,9 +17,32 @@ How to install GNOME via CENTOS 10 - TEXT - [`READ HERE`](Centos10-GNOME.txt)
 How to install GNOME via Centos for WSL - YouTUBE - [`READ HERE`](https://www.youtube.com/@mattiasvinberg) - Comming SONE
 
 <p align="center">
-<a href="https://github.com/vinberg88">
+<a href="https://github.com/vinberg88/centos/blob/main/Centos10-GNOME.txt">
 <img width="1920" height="1080" alt="Centos10-GNOME" src="https://github.com/user-attachments/assets/5c30b56f-7637-4a12-8050-f08ccfe0d5c6" />
 </p>
+
+About GNOME - https://www.gnome.org
+
+GNOME is designed to help you have the best possible computing experience. Every aspect of GNOME has been crafted to fit together
+as a harmonious whole, providing a consistent and integrated experience. Our attention to detail means a smooth and polished
+product that lets you do the things you want without getting in the way. GNOME is satisfying to use and beautiful to behold.
+GNOME provides a focused working environment that helps you get things done. It is packed with features that will make you more
+productive: a powerful search feature that helps you access all your work from one place; side-by-side windows that make it easy
+to view several documents at the same time; seamless integration with online accounts which allows you to access all your data in
+one place; and a messaging system that comfortably deals with notifications, letting you quickly respond in place or return to 
+them in a convenient time. Gnome desktop is my favorite!
+
+About CENTOS 10 STREAM for WSL2 - https://www.centos.org
+
+The CentOS Linux distribution is a stable, predictable, manageable and reproducible platform derived from the
+sources of Red Hat Enterprise Linux (RHEL). We are now looking to expand on that by creating the resources needed
+by other communities to come together and be able to build on the CentOS Linux platform. And today we start the process
+by delivering a clear governance model, increased transparency and access. In the coming weeks we aim to 
+publish our own roadmap that includes variants of the core CentOS Linux. The CentOS Project is a 
+community-driven free software effort focused around the goal of providing a rich base platform for open 
+source communities to build upon.
+
+Regards Mattias Vinberg - CENTOS 🔟 - Sweden - 2026
 
 ---
 
