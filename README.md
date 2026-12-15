@@ -1,6 +1,8 @@
 
-This page is about WSL for Centos 10 and maybe Centos 9. Build diffrent desktops for Centos Stream. From NIRI to GNOME and more desktop.
-Centos works great with WSL and WIndows 11 / 10 - Run
+Welcome! This page is about WSL for Centos 10 and maybe Centos 9. Build diffrent desktops for Centos Stream. From NIRI to GNOME and more desktop.
+Centos works great with WSL and WIndows 11 / 10 - Here you’ll find my guides for installing and building different Linux desktop environments 
+with CentOS 10 on WSL. Choose a desktop you’re curious about, follow the steps, and build a WSL setup that works for you. Try GNOME, KDE Plasma, Xfce,
+and more to see what suits your setup best. These guides are based on my own testing and experience. Have fun building on WSL2!
 
 <p align="center">
 <a href="https://github.com/vinberg88/centos/releases">
