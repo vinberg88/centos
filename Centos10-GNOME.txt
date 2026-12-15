@@ -94,9 +94,11 @@ Find More Stuff for WSL and Linux. Desktops for WSL - https://github.com/vinberg
 
 ------------------------------------------------------
 
+Lets start install for GNOME via CENTOS 10 and WSL.
+
 Download Centos 10 Stream for WSL: https://github.com/vinberg88/centos/releases
 
-Lets start install for GNOME via CENTOS 10 and WSL.
+PRESS THE BLUE ICON AND YOU WILL BE RUNNING CENTOS 10 STREAM FOR WSL.
 
 ------------------------------------------------------
 
@@ -471,7 +473,7 @@ Restart CENTOS 10 - RESTART CENTOS 10 - RESTART CENTOS 🔟
 Time to start GNOME 49 and CENTOS 10 FOR WSL =]
 
 
-NOTE - FIRST STARR X410 XSERVER THEN YOU START CENTOS 10 TERMINAL.
+NOTE - FIRST START X410 XSERVER THEN YOU START CENTOS 10 TERMINAL.
 
 
 Paste in terminal: export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2; exit;}'):0.0
@@ -512,4 +514,3 @@ Regards Mattias Vinberg - CENTOS 10 - GNOME 49 - X410 - Linux - Windows 11 - Swe
 ------------------------------------------------------
 
 ❤ Thank you for being a part of the CENTOS 10 and GNOME Project for WSL2 ❤
-
