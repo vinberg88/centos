@@ -19,7 +19,7 @@ Download Centos 9 Stream here: https://github.com/vinberg88/centos/releases
 
 How to install GNOME via CENTOS 10 - TEXT - [`READ HERE`](Centos10-GNOME.txt)
 
-How to install GNOME via Centos for WSL - YouTUBE - [`READ HERE`](https://www.youtube.com/@mattiasvinberg) - Comming SONE
+How to install GNOME via Centos for WSL - YouTUBE - [`READ HERE`](https://www.youtube.com/watch?v=zxyTxI69oUg)
 
 <p align="center">
 <a href="https://github.com/vinberg88/centos/blob/main/Centos10-GNOME.txt">
@@ -55,7 +55,7 @@ Regards Mattias Vinberg - CENTOS 🔟 - Sweden - 2026
 
 How to install NIRI via Centos for WSL - [`READ HERE`](Centos10-stream-NIRI.txt)
 
-How to install NIRI via Centos for WSL - YouTUBE - [`READ HERE`](https://www.youtube.com/@mattiasvinberg) - Comming SONE
+How to install NIRI via Centos for WSL - YouTUBE - [`READ HERE`](https://www.youtube.com/@mattiasvinber)
 
 <p align="center">
 <a href="https://github.com/vinberg88/centos/blob/main/Centos10-stream-NIRI.txt">
