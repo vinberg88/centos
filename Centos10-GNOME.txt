@@ -4,7 +4,7 @@ How to install GNOME 49 via via CENTOS 10 - TEXT VIA GITHUB
 https://github.com/vinberg88/centos/blob/main/Centos10-GNOME.txt
 
 How to install GNOME 49 via CENTOS 10 - MOVIE VIA YOUTUBE
-Coming SONE... 
+https://www.youtube.com/watch?v=zxyTxI69oUg
 
 Install CENTOS 10 via this: https://github.com/vinberg88/centos/releases/
 
