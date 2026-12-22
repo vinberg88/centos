@@ -6,7 +6,7 @@ https://github.com/vinberg88/centos/blob/main/Centos10-GNOME.txt
 How to install GNOME 49 via CENTOS 10 - MOVIE VIA YOUTUBE
 Coming SONE... 
 
-Install CENTOS 10 via this: https://github.com/vinberg88/centos
+Install CENTOS 10 via this: https://github.com/vinberg88/centos/releases/
 
 TOOLS THAT I USE FOR WSL and WINDOWS 11 - CENTOS 10 AND GNOME 49
 
@@ -26,7 +26,7 @@ https://apps.microsoft.com/detail/9p8548knj2m9?hl=sv-SE&gl=SE
      KKSSV' 4KKK LJ KKKL.'VSSKK 
      KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
      V' ' 'VKKKK LJ KKKKV' ' 'V         
-     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.5.0)
    . KKKKKA.' 'V LJ V' '.4KKKKK .       
  .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
 <QDD ++++++++++++  ++++++++++++ GFD>    
@@ -102,15 +102,11 @@ PRESS THE BLUE ICON AND YOU WILL BE RUNNING CENTOS 10 STREAM FOR WSL.
 
 ------------------------------------------------------
 
-Set passwords for your USER and ROOT ✅ Do this as ROOT USER ✅
+Set passwords for your USER and ROOT ✅ Change Adolf to your UserNAMN….
 
-Copy and paste in terminal - root user: passwd adolf
+Copy and paste in terminal - root user: sudo passwd adolf
 
-Copy and paste in terminal - root user: passwd root
-
-------------------------------------------------------
-
-NOTE - RESTART CENTOS 10 and login as NORMAL USER
+Copy and paste in terminal - root user: sudo passwd root
 
 ------------------------------------------------------
 
@@ -129,6 +125,10 @@ Add the following line: max_parallel_downloads=10 and fastestmirror=True in bott
 
 max_parallel_downloads=10
 fastestmirror=True
+
+------------------------------------------------------
+
+Reboot Centos 10 - Reboot Centos 10 - Reboot Centos 10
 
 ------------------------------------------------------
 
@@ -159,7 +159,7 @@ sudo dnf upgrade --refresh --allowerasing --nobest --skip-broken -y
      KKSSV' 4KKK LJ KKKL.'VSSKK 
      KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
      V' ' 'VKKKK LJ KKKKV' ' 'V         
-     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.5.0)
    . KKKKKA.' 'V LJ V' '.4KKKKK .       
  .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
 <QDD ++++++++++++  ++++++++++++ GFD>    
@@ -245,7 +245,7 @@ Put this in terminal to Test: fastfetch
      KKSSV' 4KKK LJ KKKL.'VSSKK 
      KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
      V' ' 'VKKKK LJ KKKKV' ' 'V         
-     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.5.0)
    . KKKKKA.' 'V LJ V' '.4KKKKK .       
  .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
 <QDD ++++++++++++  ++++++++++++ GFD>    
@@ -266,13 +266,6 @@ Install google-chrome - paste all under this paragraph in terminal - CENTOS 10 A
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
 sudo yum install ./google-chrome-stable_current_*.rpm -y
 sudo yum update google-chrome-stable
-
-------------------------------------------------------
-
-Install CODE Visual studio code - 2026 - Microsoft - CENTOS 10 - GNOME 49
-
-wget https://www.knulla.org/scripts/code-1.95.3-1731513157.el8.x86_64.rpm
-sudo dnf install ./code-1.95.3-1731513157.el8.x86_64.rpm -y
 
 ------------------------------------------------------
 
@@ -311,14 +304,6 @@ Run cava form centos 10 terminal: sudo cava
 
 ------------------------------------------------------
 
-Now lets install Spotify From Sweden - CENTOS 10 and GNOME 49
-
-sudo dnf config-manager --add-repo=https://negativo17.org/repos/epel-spotify.repo
-
-sudo dnf -y install spotify-client
-
-------------------------------------------------------
-
 Gimp for CENTOS 10 AND GNOME 49
 
 sudo dnf copr enable jridky/gimp10 rhel-10-x86_64 -y
@@ -333,7 +318,7 @@ sudo dnf install gimp -y
      KKSSV' 4KKK LJ KKKL.'VSSKK 
      KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
      V' ' 'VKKKK LJ KKKKV' ' 'V         
-     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.5.0)
    . KKKKKA.' 'V LJ V' '.4KKKKK .       
  .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
 <QDD ++++++++++++  ++++++++++++ GFD>    
@@ -387,29 +372,13 @@ sudo dnf install dconf-editor curl wget git bash* zeal* qt5* gtk* librepo* --nob
 
 ------------------------------------------------------
 
-COPY AND PASTE FOR CENTOS 10 AND GNOME 49 - 2026 - WSL - LinuX - Windows 11 - Sweden - CENTOS 10
-
-BEST ICONS FOR GNOME FOR FREE =] Tokyonight-Dark i will send some Money.
-
-
-wget https://www.xhamster.nu/Tokyonight-Dark-Icons.zip
-
-sudo mkdir -p ~/.local/share/Icons
-
-sudo unzip Tokyonight-Dark-Icons.zip -d ~/.local/share/icons/
-
-
-Works Perfect for Centos 10 and GNOME - 2026 - ✔
-
-------------------------------------------------------
-
 Fix IP problem for X410. Cant find screen problem. Look for ip adress in windows terminal / PowerShell: ipconfig
 
 OPEN POWERSHELL FROM MICROSOFT AND TYPE: ipconfig
 
 NOTE - Importent to look for ip. Last lines are IP-numbers for WSL in POWERSHELL so x410 works.
 
-SAVA IP-ADRESS FROM POWERSHELL HERE: 172.26.64.1
+SAVA IP-ADRESS FROM POWERSHELL HERE: 172.28.32.1
 
 NOW GO BACK TO CENTOS 10 Terminal and paste this.
 
@@ -420,7 +389,7 @@ sudo ls -l /etc/resolv.conf
 sudo mv /etc/resolv.conf /tmp/resolv.conf.bak
 sudo nano /etc/resolv.conf
 
-nameserver 172.26.64.1  <-- put your ip here from POWERSHELL and add nameserver.
+nameserver 172.28.32.1  <-- put your ip here from POWERSHELL and add nameserver.
 
 sudo chattr +i /etc/resolv.conf
 sudo systemctl restart systemd-resolved
@@ -436,7 +405,7 @@ DONE - Alot of problem fixed CENTOS 10 and GNOME 49 for WSL and WINDOWS 11 - 202
      KKSSV' 4KKK LJ KKKL.'VSSKK 
      KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
      V' ' 'VKKKK LJ KKKKV' ' 'V         
-     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.5.0)
    . KKKKKA.' 'V LJ V' '.4KKKKK .       
  .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
 <QDD ++++++++++++  ++++++++++++ GFD>    
@@ -473,7 +442,7 @@ Restart CENTOS 10 - RESTART CENTOS 10 - RESTART CENTOS 🔟
 Time to start GNOME 49 and CENTOS 10 FOR WSL =]
 
 
-NOTE - FIRST START X410 XSERVER THEN YOU START CENTOS 10 TERMINAL.
+NOTE - FIRST STARR X410 XSERVER THEN YOU START CENTOS 10 TERMINAL.
 
 
 Paste in terminal: export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2; exit;}'):0.0
@@ -485,7 +454,7 @@ Paste in terminal: xhost +
 Paste in terminal: dbus-launch gnome-session
 
 
-NOTE: IT TAKE SOME TIME TO START FIRST ROUND FOR GNOME 49 - CENTOS 10 - JUST WAIT REDHAT WORKS WELL UNDER WSL AND GNOME 49 =)
+NOTE: IT TAKE SOME TIME TO START FIRST ROUND FOR GNOME 49 - CENTOS 10 - JUST WAIT CENTOS WORKS WELL UNDER WSL AND GNOME 49 =)
 
 ------------------------------------------------------
 
@@ -497,7 +466,7 @@ Regards Mattias Vinberg - CENTOS 10 - GNOME 49 - X410 - Linux - Windows 11 - Swe
      KKSSV' 4KKK LJ KKKL.'VSSKK 
      KKV' 4KKKKK LJ KKKKAL 'VKK         OS: CentOS Stream 10 (Coughlan) x86_64
      V' ' 'VKKKK LJ KKKKV' ' 'V         
-     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.1.0.0)
+     .4MA.' 'VKK LJ KKV' '.4Mb.         Host: Windows Subsystem for Linux - CentOSStream-10-Alt (3.0.5.0)
    . KKKKKA.' 'V LJ V' '.4KKKKK .       
  .4D KKKKKKKA.'' LJ ''.4KKKKKKK FA.     Kernel: Linux 6.18.64.2-microsoft-standard-WSL2
 <QDD ++++++++++++  ++++++++++++ GFD>    
